@@ -21,7 +21,7 @@ const places = [
     id: 2,
     location: "Bangalore",
     students: ["osama", "kalpitha"],
-    companies: ["jp morgan", "bigbang"],
+    companies: ["jp morgan", "jp "],
     lng: 77.5926,
     lat: 12.9716,
   },
