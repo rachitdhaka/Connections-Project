@@ -35,7 +35,7 @@ export function MyMap() {
           <MapMarker key={place.id} longitude={place.lng} latitude={place.lat}>
             <MarkerContent>
               <div className="size-5 rounded-full bg-rose-500 border-2 border-white shadow-lg cursor-pointer hover:scale-110 transition-transform" />
-              <MarkerLabel position="bottom">{place.label}</MarkerLabel>
+              <MarkerLabel position="bottom">{place.location}</MarkerLabel>
             </MarkerContent>
             <MarkerPopup className="p-0 w-62">
               <div className="space-y-2 p-3">
