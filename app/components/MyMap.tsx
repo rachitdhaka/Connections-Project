@@ -25,6 +25,46 @@ const places = [
     lng: 77.5926,
     lat: 12.9716,
   },
+  {
+    id: 3,
+    location: "Mumbai",
+    students: ["arjun", "priya", "rohan"],
+    companies: ["Microsoft", "Amazon", "Flipkart"],
+    lng: 72.8777,
+    lat: 19.0760,
+  },
+  {
+    id: 4,
+    location: "Delhi",
+    students: ["neha", "amit", "sanjay", "kavya"],
+    companies: ["Paytm", "Zomato", "Swiggy", "Adobe"],
+    lng: 77.1025,
+    lat: 28.7041,
+  },
+  {
+    id: 5,
+    location: "Hyderabad",
+    students: ["vikram", "anjali", "karthik"],
+    companies: ["TCS", "Infosys", "Deloitte"],
+    lng: 78.4867,
+    lat: 17.3850,
+  },
+  {
+    id: 6,
+    location: "Pune",
+    students: ["shreya", "aditya"],
+    companies: ["Cognizant", "Wipro"],
+    lng: 73.8567,
+    lat: 18.5204,
+  },
+  {
+    id: 7,
+    location: "Chennai",
+    students: ["rahul", "divya", "suresh", "meera"],
+    companies: ["Zoho", "Freshworks", "Oracle", "Accenture"],
+    lng: 80.2707,
+    lat: 13.0827,
+  },
 ];
 
 export function MyMap() {
